@@ -2,11 +2,11 @@
 
 
 
-  * [What is TorrentBox?](#what-is-torrentbox-?-)
-  * [What is the scope of this project?](#what-is-the-scope-of-this-porject-?-)
+  * [What is TorrentBox?](#what-is-torrentbox--)
+  * [What is the scope of this project?](#what-is-the-scope-of-this-porject--)
   * [Prerequisites](#prerequisites-)
   * [Install NodeJS](#install-node-js-)
-  * [Setup](#setup--)
+  * [Setup](#setup-)
   * [Run App](#run-app-)
 
 
@@ -24,7 +24,7 @@ This project born from personal needing. Only for me. I'm sorry.
    * MongodDB (supported 3.0 and greater) [Install](https://docs.mongodb.org/manual/installation/)
 
 
-## Setup
+## Setup <a id="chapter-4"></a>
    ```text
       > $ mongo
       >   use torrent
@@ -34,7 +34,7 @@ This project born from personal needing. Only for me. I'm sorry.
 ```
 
 
-## Run App
+## Run App <a id="chapter-5"></a>
 ```text
      > $ node --harmony release.js
 ```
@@ -43,16 +43,9 @@ This project born from personal needing. Only for me. I'm sorry.
       > $ cd node_modules/mongo-express/ && node app.js -u user-mongodb -p password-mongodb -d torrent
 ```
 
-## Install Node JS
+## Install Node JS <a id="chapter-6"></a>
 ```text
       > $ ./configure
       > $ make
       > $ make install
 ```
-
-
-
-
-
-
-
