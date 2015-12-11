@@ -2,8 +2,8 @@
 
 
 
-  * [What is TorrentBox?](#chapter-1)
-  * [What is the scope of this project?](#chapter-2)
+  * [What is TorrentBox?](#what-is-torrentbox--)
+  * [What is the scope of this project?](##what-is-the-scope-of-this-porject--)
   
 
 ***
