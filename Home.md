@@ -6,6 +6,8 @@
   * [What is the scope of this project?](#what-is-the-scope-of-this-porject--)
   * [Prerequisites](#prerequisites--)
   * [Install NodeJS](#install-node-js)
+  * [Setup](#setup--)
+  * [Run App](#run-app--)
 
 
 
