@@ -19,12 +19,27 @@ This project born from personal needing. Only for me. I'm sorry.
 
 ## Prerequisites <a id="chapter-3"></a>
    * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) [Install](#install-node-js)
+   * MongodDB (supported 3.0 and greater) [Install](https://docs.mongodb.org/manual/installation/)
 
 
+## Setup
+   ```text
+      > $ mongo
+      >   use torrent
+      >   db.users.save( {username:"yourname"} )
+      >   db.createCollection("downloading",{capped:false,autoIndexId:true})
+      >   db.createCollection("folder",{capped:false,autoIndexId:true})
+```
 
 
-
-
+## Run App
+```text
+     > $ node --harmony release.js
+```
+ After open another window of terminal and prompt (this is optional only for check MongoDB on Mongo-Express)
+```text
+      > $ cd node_modules/mongo-express/ && node app.js -u user-mongodb -p password-mongodb -d torrent
+```
 
 ## Install Node JS
 ```text
