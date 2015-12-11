@@ -2,16 +2,16 @@
 
 
 
-  * [What is TorrentBox?](#what-is-torrentbox--)
-  * [What is the scope of this project?](#what-is-the-scope-of-this-porject--)
-  * [Prerequisites](#prerequisites--)
-  * [Install NodeJS](#install-node-js)
-  * [Setup](#setup--)
-  * [Run App](#run-app--)
+  * [What is TorrentBox?](#what-is-torrentbox-?-)
+  * [What is the scope of this project?](#what-is-the-scope-of-this-porject-?-)
+  * [Prerequisites](#prerequisites-)
+  * [Install NodeJS](#install-node-js-)
+  * [Setup](#setup-)
+  * [Run App](#run-app-)
 
 
 
-## What is TorrentBox ? <a id="chapter-1"></a>
+## What is TorrentBox ? 
 TorrentBox is a NodeJS webapp .
 
 
