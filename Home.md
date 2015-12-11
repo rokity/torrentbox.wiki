@@ -5,6 +5,8 @@
   * [What is TorrentBox?](#what-is-torrentbox--)
   * [What is the scope of this project?](#what-is-the-scope-of-this-porject--)
   * [Prerequisites](#prerequisites--)
+  * [Install NodeJS](#install-node-js)
+
 
 
 ## What is TorrentBox ? <a id="chapter-1"></a>
@@ -16,7 +18,7 @@ This project born from personal needing. Only for me. I'm sorry.
 
 
 ## Prerequisites <a id="chapter-3"></a>
-   * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) [Install](https://github.com/rokity/torrentbox/wiki#install-node-js)
+   * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) [Install](#install-node-js)
 
 
 
