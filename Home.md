@@ -16,7 +16,7 @@ This project born from personal needing. Only for me. I'm sorry.
 
 
 ## Prerequisites <a id="chapter-3"></a>
-   * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) 
+   * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) [Install]
 
 
 
