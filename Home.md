@@ -3,7 +3,7 @@
 
 
   * [What is TorrentBox?](#what-is-torrentbox--)
-  * [What is the scope of this project?](##what-is-the-scope-of-this-porject--)
+  * [What is the scope of this project?](#what-is-the-scope-of-this-porject--)
   
 
 ***
