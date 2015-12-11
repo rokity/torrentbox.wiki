@@ -25,9 +25,11 @@ This project born from personal needing. Only for me. I'm sorry.
 
 
 ## Install Node JS
-      * $ ./configure
-      * $ make
-      * $ make install
+```text
+      > $ ./configure
+      > $ make
+      > $ make install
+```
 
 
 
