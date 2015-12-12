@@ -20,7 +20,7 @@ This project born from personal needing. Only for me. I'm sorry.
 
 
 ## Prerequisites <a id="chapter-3"></a>
-   * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) [Install](#install-node-js)
+   * NodeJS (supported 5.1.0v and greater) [Download](https://nodejs.org/dist) [Install](#install-node-js-)
    * MongodDB (supported 3.0 and greater) [Install](https://docs.mongodb.org/manual/installation/)
 
 
