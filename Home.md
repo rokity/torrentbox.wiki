@@ -44,8 +44,10 @@ This project born from personal needing. Only for me. I'm sorry.
 ```
 
 ## Install Node JS <a id="chapter-6"></a>
+* From Source Code
 ```text
       > $ ./configure
       > $ make
       > $ make install
 ```
+* [Via Package Manager](https://nodejs.org/en/download/package-manager/)
