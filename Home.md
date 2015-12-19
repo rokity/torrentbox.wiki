@@ -30,8 +30,8 @@ This project born from personal needing. Only for me. I'm sorry.
       > $ mongo
       >   use torrent
       >   db.users.save( {username:"yourname"} )
-      >   db.createCollection("downloading",{capped:false,autoIndexId:true})
-      >   db.createCollection("folder",{capped:false,autoIndexId:true})
+      >   db.createCollection("Downloads",{capped:false,autoIndexId:true})
+      >   db.createCollection("Folder",{capped:false,autoIndexId:true})
 ```
 
 
