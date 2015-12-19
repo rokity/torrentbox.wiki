@@ -56,3 +56,11 @@ This project born from personal needing. Only for me. I'm sorry.
       > $ cd /usr/local
       > $ sudo tar xzvf ~/node-v0.10.5-linux-arm-pi.tar.gz --strip=1
 ```
+
+
+
+## Install MongoDB <a id="chapter-7"></a>
+* Raspberry Pi B+   with Jessie 
+[Instructions](https://github.com/svvitale/mongo4pi)
+* Other OS and boards 
+[Official Installation] (https://docs.mongodb.org/v3.0/installation/)
