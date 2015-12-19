@@ -2,5 +2,6 @@
   * [What is the scope of this project?](#what-is-the-scope-of-this-porject--)
   * [Prerequisites](#prerequisites-)
   * [Install NodeJS](#install-node-js-)
+  * [Install MongoDB](#install-mongodb-)
   * [Setup](#setup-)
   * [Run App](#run-app-)
